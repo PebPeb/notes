@@ -50,3 +50,16 @@ Typically the most useful configurations are the `user.name` and `user.email`. T
 git config user.name "John Doe"
 git config user.email "JohnDoe@email.com"
 ```
+
+## Verifying SSH Key with Git
+
+Working on with git it is nice to some times verify that the key is not the problem the bellow command will allow for checking if the key is the problem.
+
+```
+ssh -T git@github.com
+```
+
+If working the following should come back.
+
+
+*"Hi \<UserName\>! You've successfully authenticated, but GitHub does not provide shell access."*
