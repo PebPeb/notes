@@ -17,3 +17,10 @@ to provide a verification component which allows users to generate and monitor p
 with the DUT's interfaces together in one place.\"
 
 ![UVM Env Image](./assets/UVM_env.png)
+
+
+## Standard UVM Phases
+
+1. Build Phase - Testbench is configured and constructed
+2. Run-time Phase - Time is consumed in running the testcase on the testbench
+3. Clean up Phase - Results of the testcase are collected and reported
